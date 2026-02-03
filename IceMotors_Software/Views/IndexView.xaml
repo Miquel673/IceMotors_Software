@@ -1,0 +1,281 @@
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="IceMotors_Software.Views.IndexView"
+    BackgroundColor="White">
+
+    <Grid RowDefinitions="Auto,*">
+
+
+        <!-- HEADER -->
+        <Grid Grid.Row="0"
+      BackgroundColor="#2F49D1"
+      Padding="15"
+      ColumnDefinitions="Auto,*">
+
+            <!-- BOTÓN MENÚ -->
+            <Button Text="☰"
+            FontSize="22"
+            BackgroundColor="Transparent"
+            TextColor="White"
+            Clicked="ToggleSidebar"/>
+
+            <Label Grid.Column="1"
+           Text="IceMotors Software"
+           FontSize="18"
+           FontAttributes="Bold"
+           TextColor="White"
+           VerticalOptions="Center"
+           HorizontalOptions="Center"/>
+        </Grid>
+        
+        
+        
+        <!-- CONTENIDO -->
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Spacing="20">
+                
+
+
+
+                <!-- BIENVENIDA -->
+                <VerticalStackLayout Padding="20" Spacing="10">
+                    <Label Text="Bienvenido a IceMotors"
+                           FontSize="25"
+                           TextColor="Black"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="El software de Iceberg que te permitirá realizar tus procesos laborales dentro de la empresa de manera ágil."
+                           FontSize="13"
+                           HorizontalTextAlignment="Center"
+                           TextColor="Gray"/>
+                </VerticalStackLayout>
+
+                <!-- CARRUSEL PRINCIPAL -->
+                <VerticalStackLayout Padding="10" Spacing="10">
+
+                    <CarouselView
+                        x:Name="carouselMain"
+                        ItemsSource="{Binding ImagenesMain}"
+                        HeightRequest="200">
+
+                        <CarouselView.ItemTemplate>
+                            <DataTemplate>
+                                <Border StrokeThickness="0"
+                                        StrokeShape="RoundRectangle 20">
+                                    <Image Source="{Binding}"
+                                           Aspect="AspectFill"/>
+                                </Border>
+                            </DataTemplate>
+                        </CarouselView.ItemTemplate>
+
+                    </CarouselView>
+
+                    <IndicatorView
+                        HorizontalOptions="Center"
+                        IndicatorColor="LightGray"
+                        SelectedIndicatorColor="Black"/>
+
+                    <Label Text="Consulta, mira y solicita de manera ágil tus pedidos con la empresa"
+                           HorizontalTextAlignment="Center"
+                           TextColor="Gray"/>
+                </VerticalStackLayout>
+                
+                
+
+                <!-- CARGA LÍQUIDA -->
+                <VerticalStackLayout Padding="40" Spacing="10">
+                    <Label Text="Flota Carga Líquida"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           HorizontalTextAlignment="Center"
+                           TextColor="Gray"/>
+
+                    <CarouselView
+                        x:Name="carouselCGLQ"
+                        ItemsSource="{Binding ImagenesCGLQ}"
+                        HeightRequest="200">
+
+                        <CarouselView.ItemTemplate>
+                            <DataTemplate>
+                                <Border StrokeThickness="0"
+                                        StrokeShape="RoundRectangle 20">
+                                    <Image Source="{Binding}"
+                                           Aspect="AspectFill"/>
+                                </Border>
+                            </DataTemplate>
+                        </CarouselView.ItemTemplate>
+
+                    </CarouselView>
+
+                    <IndicatorView
+                        HorizontalOptions="Center"
+                        IndicatorColor="LightGray"
+                        SelectedIndicatorColor="Black"/>
+                </VerticalStackLayout>
+
+                <!-- CARGA SÓLIDA -->
+                <VerticalStackLayout Padding="40" Spacing="10">
+                    <Label Text="Flota Carga Sólida"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           HorizontalTextAlignment="Center"
+                           TextColor="Gray"/>
+
+                    <CarouselView
+                        x:Name="carouselCGSL"
+                        ItemsSource="{Binding ImagenesCGSL}"
+                        HeightRequest="200">
+
+                        <CarouselView.ItemTemplate>
+                            <DataTemplate>
+                                <Border StrokeThickness="0"
+                                        StrokeShape="RoundRectangle 20">
+                                    <Image Source="{Binding}"
+                                           Aspect="AspectFill"/>
+                                </Border>
+                            </DataTemplate>
+                        </CarouselView.ItemTemplate>
+
+                    </CarouselView>
+
+                    <IndicatorView
+                        HorizontalOptions="Center"
+                        IndicatorColor="LightGray"
+                        SelectedIndicatorColor="Black"/>
+                </VerticalStackLayout>
+
+                <!-- INSTALACIONES -->
+                <VerticalStackLayout Padding="40" Spacing="10">
+                    <Label Text="Nuestras Instalaciones"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           HorizontalTextAlignment="Center"
+                           TextColor="Gray"/>
+
+                    <Label Text="Cota - Cundinamarca"
+                           FontSize="15"
+                           HorizontalTextAlignment="Center"
+                           TextColor="Gray"/>
+
+                    <CarouselView
+                        x:Name="carouselSites"
+                        ItemsSource="{Binding ImagenesSites}"
+                        HeightRequest="200">
+
+                        <CarouselView.ItemTemplate>
+                            <DataTemplate>
+                                <Border StrokeThickness="0"
+                                        StrokeShape="RoundRectangle 20">
+                                    <Image Source="{Binding}"
+                                           Aspect="AspectFill"/>
+                                </Border>
+                            </DataTemplate>
+                        </CarouselView.ItemTemplate>
+
+                    </CarouselView>
+
+                    <IndicatorView
+                        HorizontalOptions="Center"
+                        IndicatorColor="LightGray"
+                        SelectedIndicatorColor="Black"/>
+                </VerticalStackLayout>
+
+                <!-- FOOTER -->
+                <Grid BackgroundColor="#2F49D1"
+                      Padding="15"
+                      RowDefinitions="Auto,Auto"
+                      ColumnDefinitions="*,*">
+
+                    <Label Text="Conoce más de nuestra empresa"
+                           TextColor="White"
+                           FontSize="12"/>
+
+                    <Label Text="Llenar formulario PQRS"
+                           Grid.Column="1"
+                           TextColor="White"
+                           FontSize="12"
+                           HorizontalOptions="End"/>
+
+                    <Label Grid.Row="1"
+                           Text="Nuestras redes sociales"
+                           TextColor="White"
+                           FontSize="11"/>
+
+                    <Label Grid.Row="1"
+                           Grid.Column="1"
+                           Text="LinkedIn · Correo"
+                           TextColor="White"
+                           FontSize="11"
+                           HorizontalOptions="End"/>
+                </Grid>
+                
+                
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- OVERLAY SIDEBAR -->
+        <Grid x:Name="SidebarOverlay"
+          IsVisible="False"
+          BackgroundColor="Transparent"
+              Padding="-12">
+
+            <Grid ColumnDefinitions="180,0">
+
+                <!-- SIDEBAR -->
+                <VerticalStackLayout
+                BackgroundColor="White"
+                Padding="10"
+                Spacing="100">
+
+                    <Label Text="Menú"
+                           TextColor="Black"
+                           FontSize="20"
+                           FontAttributes="Bold"/>
+
+                    <Button Text="Inicio"
+                        Clicked="CerrarSidebar"/>
+
+                    <Button Text="Iniciar sesión"
+                            BackgroundColor="#2F49D1"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="12"
+                            HeightRequest="45"
+                            Clicked="IrLogin"/>
+
+                    <Button Text="Crear cuenta"
+                            BackgroundColor="Transparent"
+                            TextColor="#2F49D1"
+                            BorderColor="#2F49D1"
+                            BorderWidth="2"
+                            FontAttributes="Bold"
+                            CornerRadius="12"
+                            HeightRequest="45"
+                            Clicked="IrRegister"/>
+
+                    <Button Text="Cerrar"
+                            BackgroundColor="Transparent"
+                            TextColor="#2F49D1"
+                            BorderColor="#2F49D1"
+                            BorderWidth="2"
+                            FontAttributes="Bold"
+                            CornerRadius="12"
+                            HeightRequest="45"
+                            Clicked="CerrarSidebar"/>
+                </VerticalStackLayout>
+
+                <!-- ZONA OSCURA (cerrar al tocar) -->
+                <BoxView Grid.Column="1">
+                    <BoxView.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="CerrarSidebar"/>
+                    </BoxView.GestureRecognizers>
+                </BoxView>
+
+            </Grid>
+        </Grid>
+
+    </Grid>
+</ContentPage>

@@ -1,0 +1,8 @@
+<api type="release" assembly-name="IceMotors_Software" mvid="2074145540cc4f4487866fc0b64f9f94">
+  <module assembly-name="IceMotors_Software" mvid="2074145540cc4f4487866fc0b64f9f94" mvid-bytes="VRR0IMxARE+Hhm/Atk+flA==">
+    <types-scratch>
+      <entry key="crc6486c5aee9956e297a/MainActivity" java-name="crc6486c5aee9956e297a/MainActivity" managed-type-name="IceMotors_Software.MainActivity" token="33554442" />
+      <entry key="crc6486c5aee9956e297a/MainApplication" java-name="crc6486c5aee9956e297a/MainApplication" managed-type-name="IceMotors_Software.MainApplication" token="33554443" />
+    </types-scratch>
+  </module>
+</api>

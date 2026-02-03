@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="IceMotors_Software.Views.LoginView"
+             Title="Login">
+
+    <Grid RowDefinitions=".2*,.5*">
+
+        <CarouselView x:Name="imageCarousel"
+              HeightRequest="250">
+            <CarouselView.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+                    <x:String>shacman.png</x:String>
+                    <x:String>shacmanroj.png</x:String>
+                    <x:String>shacmanamar.png</x:String>
+                </x:Array>
+            </CarouselView.ItemsSource>
+
+            <CarouselView.ItemTemplate>
+                <DataTemplate>
+                    <Image Source="{Binding .}"
+                   Aspect="AspectFill"/>
+                </DataTemplate>
+            </CarouselView.ItemTemplate>
+        </CarouselView>
+
+        <Grid BackgroundColor="#2b48cf" Opacity=".5"/>
+
+        <Grid ColumnDefinitions="*,*">
+            <Image Aspect="AspectFit"
+                   Margin="200,0,0,10"
+                           HeightRequest="200"
+                           WidthRequest="250"
+                           Source="iceberg_logo.png"/>
+        </Grid>
+        
+        <Grid Grid.Row="1">
+            <RoundRectangle Margin="-5,-30,-5,-20"
+                            CornerRadius="30,30,0,0"
+                            Fill="#3146ac"/>
+
+            <Border StrokeShape="RoundRectangle 25"
+                    BackgroundColor="#2b48cf"
+                    Padding="30,10"
+                    Margin="20,0,20,235">
+
+                <VerticalStackLayout Spacing="20">
+
+                    <Label FontAttributes="Bold"
+               FontFamily="RG"
+               FontSize="20"
+               Text="Inicia Sesion con tu cuenta empresarial"
+               TextColor="White"/>
+
+
+
+                    <!-- Email -->
+                    <Grid Margin="0,5,0,0"
+              ColumnDefinitions="70,*"
+              HeightRequest="60">
+
+                        <Border BackgroundColor="#EDEBF6"
+                    StrokeShape="RoundRectangle 10"
+                    HeightRequest="60"
+                    WidthRequest="60"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center">
+
+                            <Image HorizontalOptions="Center"
+                       VerticalOptions="Center">
+                                <Image.Source>
+                                    <FontImageSource
+                            FontFamily="AwesomeSolid"
+                            Glyph="&#xf0e0;"
+                            Size="28"
+                            Color="#4F3F9B" />
+                                </Image.Source>
+                            </Image>
+                        </Border>
+
+                        <Entry Grid.Column="1"
+                                Placeholder="Email"
+                               PlaceholderColor="White"
+                               VerticalOptions="Center"
+                               TextColor="White"/>
+                    </Grid>
+
+                    <!-- Password -->
+                    <Grid Margin="0,10,0,0"
+                          ColumnDefinitions="70,*"
+                          HeightRequest="60">
+
+                        <Border BackgroundColor="#EDEBF6"
+                                StrokeShape="RoundRectangle 10"
+                                HeightRequest="60"
+                                WidthRequest="60"
+                                HorizontalOptions="Center"
+                                VerticalOptions="Center">
+
+                            <Image HorizontalOptions="Center"
+                       VerticalOptions="Center">
+                                <Image.Source>
+                                    <FontImageSource
+                            FontFamily="AwesomeSolid"
+                            Glyph="&#xf084;"
+                            Size="28"
+                            Color="#4F3F9B" />
+                                </Image.Source>
+                            </Image>
+                        </Border>
+
+                        <Entry Grid.Column="1"
+                               Placeholder="Password"
+                               PlaceholderColor="White"
+                               VerticalOptions="Center"
+                               TextColor="Black"
+                               IsPassword="True"/>  
+                    </Grid>
+
+                    <HorizontalStackLayout Spacing="10">
+                        <CheckBox x:Name="RecUsuario"
+                          Color="White"/>
+                        <Label Text="¿Recordar Usuario?"
+                       TextColor="White"
+                       VerticalOptions="Center"/>
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+            </Border>
+
+
+        </Grid>
+
+        <Grid Grid.Row="1">
+
+            <Border StrokeShape="RoundRectangle 30,30,0,0"
+                    Stroke="Transparent"
+                    BackgroundColor="#d2cfcf"
+                    Padding="30,20,30,0"
+                    Margin="0,343,0,0" >
+
+                <VerticalStackLayout Spacing="20">
+
+                    <Button Text="Log in"
+                            Margin="10,0,10,0"
+                    BackgroundColor="#2b48cf"
+                    TextColor="White"
+                    HeightRequest="60"
+                    CornerRadius="15"/>
+
+                    <Button Text="Create your account"
+                            Margin="40,0,40,0"
+                    BackgroundColor="#aaaaaa"
+                    TextColor="#2b48cf"
+                    HeightRequest="60"
+                    CornerRadius="15"/>
+
+                    <Label Text="Forgot your password?"
+                    HorizontalOptions="Center"
+                    TextColor="#2b48cf"
+                    TextDecorations="Underline"/>
+
+                    
+
+                </VerticalStackLayout>
+
+            </Border>
+
+        </Grid>
+
+
+
+
+    </Grid>
+
+</ContentPage>

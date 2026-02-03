@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc6486c5aee9956e297a" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="IceMotors_Software.MainActivity, IceMotors_Software">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc6486c5aee9956e297a" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="IceMotors_Software.MainApplication, IceMotors_Software" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="IceMotors_Software" module-name="IceMotors_Software.dll">
+    <type assembly-qualified-name="IceMotors_Software.MainActivity, IceMotors_Software, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="icemotors_software.MainActivity" java-key="crc6486c5aee9956e297a.MainActivity" managed-key="IceMotors_Software.MainActivity" partial-assembly-qualified-name="IceMotors_Software.MainActivity, IceMotors_Software" />
+    <type assembly-qualified-name="IceMotors_Software.MainApplication, IceMotors_Software, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="icemotors_software.MainApplication" java-key="crc6486c5aee9956e297a.MainApplication" managed-key="IceMotors_Software.MainApplication" partial-assembly-qualified-name="IceMotors_Software.MainApplication, IceMotors_Software" />
+  </acw-types>
+</api>
